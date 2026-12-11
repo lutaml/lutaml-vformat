@@ -34,5 +34,5 @@ Gem::Specification.new do |spec|
   end
   spec.require_paths = ["lib"]
 
-  spec.add_dependency "lutaml-model", "~> 0.8.164"
+  spec.add_dependency "lutaml", "~> 0.12.0"
 end
