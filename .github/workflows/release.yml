@@ -6,8 +6,10 @@ name: release
 # reusable workflow publishes via OIDC Trusted Publishing. No pat_token =
 # github.token for git operations (all deps are public rubygems).
 permissions:
+permissions:
   contents: write
   id-token: write
+  pull-requests: write
 
 on:
   workflow_dispatch:
